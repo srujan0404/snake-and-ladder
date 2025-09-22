@@ -1,0 +1,14 @@
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/model/BotPlayer.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/strategy/StartingStrategy.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/entity/Snake.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/strategy/WinningStrategy.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/model/HumanPlayer.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/service/GameService.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/service/impl/DiceServiceImpl.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/strategy/impl/ExactWinningStrategy.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/entity/Ladder.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/service/BoardService.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/model/Player.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/SnakeLadderApplication.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/strategy/impl/RollSixStartingStrategy.java
+/Users/dharmasrujanreddy/Downloads/personal/snake-and-ladder/src/main/java/com/example/snakeladder/service/DiceService.java
